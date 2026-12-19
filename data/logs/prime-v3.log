@@ -1,0 +1,23 @@
+Tue Dec 15 04:08:09 UTC 2026
+34c56acbb6bc646e363419d202312f90dc702aff
+134f37f8962c52c73095e34e870702025d219a6efaa7352f3e46fa988b384040  experiments/profile-1214.txt
+456 experiments/profile-1214.txt
+Filesystem   1024-blocks      Used Available Capacity iused     ifree %iused  Mounted on
+/dev/disk3s5   239311296 135774588  76035664    65% 1048447 760356640    0%   /System/Volumes/Data
+guard exit=0 sampled_peak_KiB=0 swap_start_MiB=464.00 end_MiB=464.00 node=1 peak_sampled_MiB=464.00
+Filesystem   1024-blocks      Used Available Capacity iused     ifree %iused  Mounted on
+/dev/disk3s5   239311296 117844136  93964608    56% 1221141 939646080    0%   /System/Volumes/Data
+guard exit=0 sampled_peak_KiB=0 swap_start_MiB=416.25 end_MiB=416.25 node=2 peak_sampled_MiB=416.25
+[warpgrid-metal-tp] Rank 0 listening on 192.0.2.10:28491 for worker...
+[warpgrid-metal-tp] Rank 1 connecting to 192.0.2.10:28491...
+[warpgrid-metal-tp] Rank 0 Direct Apple Thunderbolt RDMA (UC) ACTIVE: dev=rdma_en2 port=1 gid=2 qpn=2304->2304 mtu=4096 ring=8x40KiB cb_visits=12
+[warpgrid-metal-tp] Rank 1 Direct Apple Thunderbolt RDMA (UC) ACTIVE: dev=rdma_en2 port=1 gid=2 qpn=2304->2304 mtu=4096 ring=8x40KiB cb_visits=12
+expert_profile=134f37f8962c52c73095e34e870702025d219a6efaa7352f3e46fa988b384040 slots=456
+expert_profile=134f37f8962c52c73095e34e870702025d219a6efaa7352f3e46fa988b384040 slots=456
+primed_seconds=47.3453 source_bytes=8573091840
+bank installed_bytes=8573095488 requests=0 rows=0 logical_bytes=0 bank_read_s=0 bank_compute_s=0
+peer activation_bytes=0 matrix_setup_bytes=0 frames_each_direction=0 frame_bytes=40960
+bank installed_bytes=8573095488 requests=0 rows=0 logical_bytes=0 bank_read_s=0 bank_compute_s=0
+peer activation_bytes=0 matrix_setup_bytes=0 frames_each_direction=0 frame_bytes=40960
+guard exit=0 sampled_peak_KiB=117840 swap_start_MiB=464.00 end_MiB=464.00 node=1 peak_sampled_MiB=464.00
+guard exit=0 sampled_peak_KiB=30960 swap_start_MiB=416.25 end_MiB=416.25 node=2 peak_sampled_MiB=416.25

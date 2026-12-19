@@ -1,0 +1,10 @@
+Tue Dec 15 05:27:20 UTC 2026
+2c18e3c66e63a369c9d73ff2f6079c68a26b9df2
+cd5e013bb700ef4d7b091c6e723dbaf6c8d16fb956263569430b1dd9ac07bcd1  experiments/profile-1214.txt
+1370 experiments/profile-1214.txt
+Filesystem   1024-blocks      Used Available Capacity iused     ifree %iused  Mounted on
+/dev/disk3s5   239311296 135838784  75971468    65% 1048317 759714680    0%   /System/Volumes/Data
+guard exit=0 sampled_peak_KiB=0 swap_start_MiB=472.88 end_MiB=472.88 node=1 peak_sampled_MiB=472.88 thermal_peak=0
+Filesystem   1024-blocks      Used Available Capacity iused     ifree %iused  Mounted on
+/dev/disk3s5   239311296 126250508  85558224    60% 1221634 855582240    0%   /System/Volumes/Data
+guard exit=0 sampled_peak_KiB=0 swap_start_MiB=416.25 end_MiB=416.25 node=2 peak_sampled_MiB=416.25 thermal_peak=0

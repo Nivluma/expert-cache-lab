@@ -1,0 +1,23 @@
+Tue Dec 15 05:28:39 UTC 2026
+2c18e3c66e63a369c9d73ff2f6079c68a26b9df2
+cd5e013bb700ef4d7b091c6e723dbaf6c8d16fb956263569430b1dd9ac07bcd1  experiments/profile-1214.txt
+1370 experiments/profile-1214.txt
+Filesystem   1024-blocks      Used Available Capacity iused     ifree %iused  Mounted on
+/dev/disk3s5   239311296 135840748  75969504    65% 1048317 759695040    0%   /System/Volumes/Data
+guard exit=0 sampled_peak_KiB=0 swap_start_MiB=472.88 end_MiB=472.88 node=1 peak_sampled_MiB=472.88 thermal_peak=0
+Filesystem   1024-blocks      Used Available Capacity iused     ifree %iused  Mounted on
+/dev/disk3s5   239311296 126252228  85556504    60% 1221631 855565040    0%   /System/Volumes/Data
+guard exit=0 sampled_peak_KiB=0 swap_start_MiB=416.25 end_MiB=416.25 node=2 peak_sampled_MiB=416.25 thermal_peak=0
+[warpgrid-metal-tp] Rank 0 listening on 192.0.2.10:28491 for worker...
+[warpgrid-metal-tp] Rank 1 connecting to 192.0.2.10:28491...
+[warpgrid-metal-tp] Rank 1 Direct Apple Thunderbolt RDMA (UC) ACTIVE: dev=rdma_en2 port=1 gid=2 qpn=2304->2304 mtu=4096 ring=8x40KiB cb_visits=12
+expert_profile=cd5e013bb700ef4d7b091c6e723dbaf6c8d16fb956263569430b1dd9ac07bcd1 slots=1370
+[warpgrid-metal-tp] Rank 0 Direct Apple Thunderbolt RDMA (UC) ACTIVE: dev=rdma_en2 port=1 gid=2 qpn=2304->2304 mtu=4096 ring=8x40KiB cb_visits=12
+expert_profile=cd5e013bb700ef4d7b091c6e723dbaf6c8d16fb956263569430b1dd9ac07bcd1 slots=1370
+bank installed_bytes=17183792272 requests=0 rows=0 logical_bytes=0 bank_read_s=0 bank_compute_s=0
+peer activation_bytes=0 matrix_setup_bytes=0 frames_each_direction=0 frame_bytes=40960
+bank installed_bytes=17183792272 requests=0 rows=0 logical_bytes=0 bank_read_s=0 bank_compute_s=0
+peer activation_bytes=0 matrix_setup_bytes=0 frames_each_direction=0 frame_bytes=40960
+primed_seconds=96.3746 source_bytes=17183784960
+guard exit=0 sampled_peak_KiB=31152 swap_start_MiB=416.25 end_MiB=416.25 node=2 peak_sampled_MiB=416.25 thermal_peak=0
+guard exit=0 sampled_peak_KiB=118288 swap_start_MiB=472.88 end_MiB=472.88 node=1 peak_sampled_MiB=472.88 thermal_peak=0

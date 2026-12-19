@@ -1,0 +1,3 @@
+model-00047-of-00048.safetensors d2f2b00b1913d0c508acee1c04051c648ce9dcf4e0328702fc5f0ed4d14dc7bf 307.038942875
+model-00048-of-00048.safetensors 56f2a0e34e77d02ced3a9a25569283b1836dd0480faeb5c26811d9fdb70e9ead 307.08758324999997
+guard exit=0 sampled_peak_KiB=23632 swap_start_MiB=429.88 end_MiB=429.88
